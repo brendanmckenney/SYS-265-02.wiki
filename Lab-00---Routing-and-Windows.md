@@ -1,2 +1,2 @@
-### Week 1 - Lab 00
+# Week 1 - Lab 00
 
