@@ -5,7 +5,7 @@
 I decided to setup DHCP services through Active Directory instead of using pfSense. 
 
 The first step taken was to install DHCP Server feature in Active Directory.
-![Seen here](https://imgur.com/PMCXX92)
+![image](https://user-images.githubusercontent.com/43732437/107579515-3fe99700-6bc3-11eb-93a5-a0af51967f22.png)
 
 In addition to this DHCP Management tools should be installed as well.
 ![image](https://user-images.githubusercontent.com/43732437/107579422-1f214180-6bc3-11eb-8e05-30c8a782eeb0.png)
