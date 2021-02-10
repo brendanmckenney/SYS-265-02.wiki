@@ -14,5 +14,10 @@ After this is completed, configuration of DHCP must occur in order to set scope 
 
 Now, the DHCP Wizard will guide you through the setup. The scope must be set, DNS server(s), and default gateway. 
 
-Once this is set, all of the systems in the domain will be affected by the 
+Once this is set, all of the systems in the domain will be affected by the the addition of DHCP.
+On windows systems, the IPv4 config should be changed to automatic for the ip address and for the DNS server. 
+To test that the system is obtaining network information from the DHCP server, type:
+`ipconfig /all` into the command prompt.
+
+It should indicate the system is using an ip address within the set scope, indicate the correct DNS server, and finally indicate the correct address of the DHCP server. 
 
