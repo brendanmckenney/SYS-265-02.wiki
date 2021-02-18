@@ -29,6 +29,7 @@ Access the Windows Server VM using RDC or Remote Desktop Connection on a windows
 The **Computer** field should contain the IP address of the VM. If there is no username field, click on Show Options in the bottom left of the window.
 
 Type in the default username (Administrator). You will be prompted for the password once you connect. 
+
 ![image](https://user-images.githubusercontent.com/43732437/108399157-d59aad00-71e7-11eb-9d16-e02620dabba6.png)
 
 ## Reflection
