@@ -6,7 +6,7 @@ This is the most simple of the things covered in the lab. It requires one comman
 
 ## Deleting an OU via powershell
 This part of the lab was also simple, and only required one command. However, if the OU that you are trying to delete was created with the option "Protect this OU from accidental deletion" the powershell code requires a few more lines.
-### HOW TO DELETE IF NOT PROTECTED: `Remove-ADOrganizationalUnit -Identity "OU=TestOU,DC=Brendan,DC=com`
+### HOW TO DELETE IF NOT PROTECTED: `Remove-ADOrganizationalUnit -Identity "OU=TestOU,DC=Brendan,DC=com"`
 
 ### HOW TO DELETE A PROTECTED OU: `Get-ADOrganizationalUnit -filter "Name -eq 'Test OU'" | Set-ADOrganizationalUnit 
 -ProtectedFromAccidentalDeletion $False -PassThru | Remove-ADOrganizationalUnit`
